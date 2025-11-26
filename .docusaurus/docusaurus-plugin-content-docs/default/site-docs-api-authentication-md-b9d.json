@@ -1,0 +1,23 @@
+{
+  "id": "API/authentication",
+  "title": "Authentication API",
+  "description": "Description",
+  "source": "@site/docs/API/authentication.md",
+  "sourceDirName": "API",
+  "slug": "/API/authentication",
+  "permalink": "/API/authentication",
+  "draft": false,
+  "unlisted": false,
+  "tags": [],
+  "version": "current",
+  "frontMatter": {},
+  "sidebar": "tutorialSidebar",
+  "previous": {
+    "title": "Unleash Stream CLI Device Setup",
+    "permalink": "/API/unleash-devices"
+  },
+  "next": {
+    "title": "Missions API Documentation",
+    "permalink": "/API/missions"
+  }
+}

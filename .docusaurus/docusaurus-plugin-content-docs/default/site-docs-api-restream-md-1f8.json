@@ -1,0 +1,23 @@
+{
+  "id": "API/restream",
+  "title": "Unleash Stream CLI – Add Stream",
+  "description": "Once the devices are created and ready to use, you can begin sending your local streams to Unleash live. The Unleash Stream CLI supports a variety of streams from different devices (RTMP, RTSP, HTTP, UDP) and allows them to run in the background. It also automatically restarts the streams if any issues are encountered during the streaming process.",
+  "source": "@site/docs/API/restream.md",
+  "sourceDirName": "API",
+  "slug": "/API/restream",
+  "permalink": "/API/restream",
+  "draft": false,
+  "unlisted": false,
+  "tags": [],
+  "version": "current",
+  "frontMatter": {},
+  "sidebar": "tutorialSidebar",
+  "previous": {
+    "title": "Flight Logs API",
+    "permalink": "/API/flight-logs"
+  },
+  "next": {
+    "title": "user-tasks",
+    "permalink": "/API/user-tasks"
+  }
+}

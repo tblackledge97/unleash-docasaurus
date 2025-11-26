@@ -1,0 +1,23 @@
+{
+  "id": "API/user-tasks",
+  "title": "user-tasks",
+  "description": "Job & Task Management API",
+  "source": "@site/docs/API/user-tasks.md",
+  "sourceDirName": "API",
+  "slug": "/API/user-tasks",
+  "permalink": "/API/user-tasks",
+  "draft": false,
+  "unlisted": false,
+  "tags": [],
+  "version": "current",
+  "frontMatter": {},
+  "sidebar": "tutorialSidebar",
+  "previous": {
+    "title": "Unleash Stream CLI – Add Stream",
+    "permalink": "/API/restream"
+  },
+  "next": {
+    "title": "Unleash Stream CLI – List & Manage Streams",
+    "permalink": "/API/streams-management"
+  }
+}

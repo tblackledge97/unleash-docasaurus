@@ -1,0 +1,23 @@
+{
+  "id": "API/analytics",
+  "title": "Analytics API",
+  "description": "Description",
+  "source": "@site/docs/API/analytics.md",
+  "sourceDirName": "API",
+  "slug": "/API/analytics",
+  "permalink": "/API/analytics",
+  "draft": false,
+  "unlisted": false,
+  "tags": [],
+  "version": "current",
+  "frontMatter": {},
+  "sidebar": "tutorialSidebar",
+  "previous": {
+    "title": "Introduction",
+    "permalink": "/"
+  },
+  "next": {
+    "title": "Unleash Live API Reference",
+    "permalink": "/API/api-index"
+  }
+}

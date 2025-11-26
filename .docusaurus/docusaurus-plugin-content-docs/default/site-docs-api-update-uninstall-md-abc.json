@@ -1,0 +1,23 @@
+{
+  "id": "API/update-uninstall",
+  "title": "Unleash Stream CLI Update and Uninstall",
+  "description": "Unleash live support team will contact you when there is a new update being released.",
+  "source": "@site/docs/API/update-uninstall.md",
+  "sourceDirName": "API",
+  "slug": "/API/update-uninstall",
+  "permalink": "/API/update-uninstall",
+  "draft": false,
+  "unlisted": false,
+  "tags": [],
+  "version": "current",
+  "frontMatter": {},
+  "sidebar": "tutorialSidebar",
+  "previous": {
+    "title": "Unleash Stream CLI System Requirements",
+    "permalink": "/API/prerequisites"
+  },
+  "next": {
+    "title": "Flight Logs API",
+    "permalink": "/API/flight-logs"
+  }
+}

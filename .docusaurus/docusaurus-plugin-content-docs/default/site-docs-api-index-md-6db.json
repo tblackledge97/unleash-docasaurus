@@ -1,0 +1,14 @@
+{
+  "id": "API/index",
+  "title": "Unleash Live API Reference",
+  "description": "Last Updated: 2025-11-12",
+  "source": "@site/docs/API/index.md",
+  "sourceDirName": "API",
+  "slug": "/API/",
+  "permalink": "/API/",
+  "draft": false,
+  "unlisted": false,
+  "tags": [],
+  "version": "current",
+  "frontMatter": {}
+}

@@ -1,0 +1,23 @@
+{
+  "id": "API/flight-logs",
+  "title": "Flight Logs API",
+  "description": "Description",
+  "source": "@site/docs/API/flight-logs.md",
+  "sourceDirName": "API",
+  "slug": "/API/flight-logs",
+  "permalink": "/API/flight-logs",
+  "draft": false,
+  "unlisted": false,
+  "tags": [],
+  "version": "current",
+  "frontMatter": {},
+  "sidebar": "tutorialSidebar",
+  "previous": {
+    "title": "Unleash Stream CLI Update and Uninstall",
+    "permalink": "/API/update-uninstall"
+  },
+  "next": {
+    "title": "Unleash Stream CLI – Add Stream",
+    "permalink": "/API/restream"
+  }
+}

@@ -1,0 +1,23 @@
+{
+  "id": "API/update-devices",
+  "title": "Unleash Stream CLI Device Setup",
+  "description": "When the unleash-stream service is running, you can communicate with the service using Unleash-stream-cli commands that allow you to add, remove, start, or stop the streams.",
+  "source": "@site/docs/API/update-devices.md",
+  "sourceDirName": "API",
+  "slug": "/API/update-devices",
+  "permalink": "/API/update-devices",
+  "draft": false,
+  "unlisted": false,
+  "tags": [],
+  "version": "current",
+  "frontMatter": {},
+  "sidebar": "tutorialSidebar",
+  "previous": {
+    "title": "Missions API Documentation",
+    "permalink": "/API/missions"
+  },
+  "next": {
+    "title": "CLI Help",
+    "permalink": "/API/cli-help"
+  }
+}

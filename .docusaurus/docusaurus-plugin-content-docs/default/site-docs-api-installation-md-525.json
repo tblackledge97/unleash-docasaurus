@@ -1,0 +1,23 @@
+{
+  "id": "API/installation",
+  "title": "Unleash Stream CLI Installation",
+  "description": "This documentation explains how to install the Unleash Stream CLI on Linux systems.",
+  "source": "@site/docs/API/installation.md",
+  "sourceDirName": "API",
+  "slug": "/API/installation",
+  "permalink": "/API/installation",
+  "draft": false,
+  "unlisted": false,
+  "tags": [],
+  "version": "current",
+  "frontMatter": {},
+  "sidebar": "tutorialSidebar",
+  "previous": {
+    "title": "Unleash Live API Reference",
+    "permalink": "/API/api-index"
+  },
+  "next": {
+    "title": "Unleash CLI Model Deployment Guide",
+    "permalink": "/API/unleash-ai-cli"
+  }
+}

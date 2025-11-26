@@ -1,0 +1,128 @@
+{
+  "docusaurus-plugin-content-docs": {
+    "default": {
+      "path": "/",
+      "versions": [
+        {
+          "name": "current",
+          "label": "Next",
+          "isLast": true,
+          "path": "/",
+          "mainDocId": "index",
+          "docs": [
+            {
+              "id": "API/analytics",
+              "path": "/API/analytics",
+              "sidebar": "tutorialSidebar"
+            },
+            {
+              "id": "API/annotation",
+              "path": "/API/annotation",
+              "sidebar": "tutorialSidebar"
+            },
+            {
+              "id": "API/api-index",
+              "path": "/API/api-index",
+              "sidebar": "tutorialSidebar"
+            },
+            {
+              "id": "API/authentication",
+              "path": "/API/authentication",
+              "sidebar": "tutorialSidebar"
+            },
+            {
+              "id": "API/cli-help",
+              "path": "/API/cli-help",
+              "sidebar": "tutorialSidebar"
+            },
+            {
+              "id": "API/flight-logs",
+              "path": "/API/flight-logs",
+              "sidebar": "tutorialSidebar"
+            },
+            {
+              "id": "API/installation",
+              "path": "/API/installation",
+              "sidebar": "tutorialSidebar"
+            },
+            {
+              "id": "API/media-drive",
+              "path": "/API/media-drive",
+              "sidebar": "tutorialSidebar"
+            },
+            {
+              "id": "API/missions",
+              "path": "/API/missions",
+              "sidebar": "tutorialSidebar"
+            },
+            {
+              "id": "API/prerequisites",
+              "path": "/API/prerequisites",
+              "sidebar": "tutorialSidebar"
+            },
+            {
+              "id": "API/restream",
+              "path": "/API/restream",
+              "sidebar": "tutorialSidebar"
+            },
+            {
+              "id": "API/streams-management",
+              "path": "/API/streams-management",
+              "sidebar": "tutorialSidebar"
+            },
+            {
+              "id": "API/unleash-ai-cli",
+              "path": "/API/unleash-ai-cli",
+              "sidebar": "tutorialSidebar"
+            },
+            {
+              "id": "API/unleash-devices",
+              "path": "/API/unleash-devices",
+              "sidebar": "tutorialSidebar"
+            },
+            {
+              "id": "API/update-devices",
+              "path": "/API/update-devices",
+              "sidebar": "tutorialSidebar"
+            },
+            {
+              "id": "API/update-uninstall",
+              "path": "/API/update-uninstall",
+              "sidebar": "tutorialSidebar"
+            },
+            {
+              "id": "API/user-tasks",
+              "path": "/API/user-tasks",
+              "sidebar": "tutorialSidebar"
+            },
+            {
+              "id": "index",
+              "path": "/",
+              "sidebar": "tutorialSidebar"
+            }
+          ],
+          "draftIds": [],
+          "sidebars": {
+            "tutorialSidebar": {
+              "link": {
+                "path": "/",
+                "label": "index"
+              }
+            }
+          }
+        }
+      ],
+      "breadcrumbs": true
+    }
+  },
+  "@cmfcmf/docusaurus-search-local": {
+    "default": {
+      "titleBoost": 5,
+      "contentBoost": 1,
+      "tagsBoost": 3,
+      "parentCategoriesBoost": 2,
+      "indexDocSidebarParentCategories": 0,
+      "maxSearchResults": 8
+    }
+  }
+}

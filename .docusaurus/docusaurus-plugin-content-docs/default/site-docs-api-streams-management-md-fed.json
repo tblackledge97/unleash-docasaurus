@@ -1,0 +1,19 @@
+{
+  "id": "API/streams-management",
+  "title": "Unleash Stream CLI – List & Manage Streams",
+  "description": "From this point on, you can add additional streams for different devices or monitor and check the status of the currently running ones. To do so, run:",
+  "source": "@site/docs/API/streams-management.md",
+  "sourceDirName": "API",
+  "slug": "/API/streams-management",
+  "permalink": "/API/streams-management",
+  "draft": false,
+  "unlisted": false,
+  "tags": [],
+  "version": "current",
+  "frontMatter": {},
+  "sidebar": "tutorialSidebar",
+  "previous": {
+    "title": "user-tasks",
+    "permalink": "/API/user-tasks"
+  }
+}

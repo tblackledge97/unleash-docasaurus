@@ -1,0 +1,23 @@
+{
+  "id": "API/cli-help",
+  "title": "CLI Help",
+  "description": "Available commands can be displayed using:",
+  "source": "@site/docs/API/cli-help.md",
+  "sourceDirName": "API",
+  "slug": "/API/cli-help",
+  "permalink": "/API/cli-help",
+  "draft": false,
+  "unlisted": false,
+  "tags": [],
+  "version": "current",
+  "frontMatter": {},
+  "sidebar": "tutorialSidebar",
+  "previous": {
+    "title": "Unleash Stream CLI Device Setup",
+    "permalink": "/API/update-devices"
+  },
+  "next": {
+    "title": "Unleash Stream CLI System Requirements",
+    "permalink": "/API/prerequisites"
+  }
+}

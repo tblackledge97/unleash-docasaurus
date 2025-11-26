@@ -1,0 +1,23 @@
+{
+  "id": "API/api-index",
+  "title": "Unleash Live API Reference",
+  "description": "Last Updated: 2025-11-12",
+  "source": "@site/docs/API/api-index.md",
+  "sourceDirName": "API",
+  "slug": "/API/api-index",
+  "permalink": "/API/api-index",
+  "draft": false,
+  "unlisted": false,
+  "tags": [],
+  "version": "current",
+  "frontMatter": {},
+  "sidebar": "tutorialSidebar",
+  "previous": {
+    "title": "Analytics API",
+    "permalink": "/API/analytics"
+  },
+  "next": {
+    "title": "Unleash Stream CLI Installation",
+    "permalink": "/API/installation"
+  }
+}

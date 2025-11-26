@@ -1,0 +1,23 @@
+{
+  "id": "API/media-drive",
+  "title": "Media Drive API Documentation",
+  "description": "---",
+  "source": "@site/docs/API/media-drive.md",
+  "sourceDirName": "API",
+  "slug": "/API/media-drive",
+  "permalink": "/API/media-drive",
+  "draft": false,
+  "unlisted": false,
+  "tags": [],
+  "version": "current",
+  "frontMatter": {},
+  "sidebar": "tutorialSidebar",
+  "previous": {
+    "title": "Annotation API",
+    "permalink": "/API/annotation"
+  },
+  "next": {
+    "title": "Unleash Stream CLI Device Setup",
+    "permalink": "/API/unleash-devices"
+  }
+}

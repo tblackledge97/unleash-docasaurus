@@ -1,0 +1,23 @@
+{
+  "id": "API/annotation",
+  "title": "Annotation API",
+  "description": "Description",
+  "source": "@site/docs/API/annotation.md",
+  "sourceDirName": "API",
+  "slug": "/API/annotation",
+  "permalink": "/API/annotation",
+  "draft": false,
+  "unlisted": false,
+  "tags": [],
+  "version": "current",
+  "frontMatter": {},
+  "sidebar": "tutorialSidebar",
+  "previous": {
+    "title": "Unleash CLI Model Deployment Guide",
+    "permalink": "/API/unleash-ai-cli"
+  },
+  "next": {
+    "title": "Media Drive API Documentation",
+    "permalink": "/API/media-drive"
+  }
+}

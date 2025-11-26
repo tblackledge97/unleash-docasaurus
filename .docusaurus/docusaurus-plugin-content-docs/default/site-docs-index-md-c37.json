@@ -1,0 +1,19 @@
+{
+  "id": "index",
+  "title": "Introduction",
+  "description": "Welcome to the Unleash live API suite, where innovation meets efficiency!",
+  "source": "@site/docs/index.md",
+  "sourceDirName": ".",
+  "slug": "/",
+  "permalink": "/",
+  "draft": false,
+  "unlisted": false,
+  "tags": [],
+  "version": "current",
+  "frontMatter": {},
+  "sidebar": "tutorialSidebar",
+  "next": {
+    "title": "Analytics API",
+    "permalink": "/API/analytics"
+  }
+}
